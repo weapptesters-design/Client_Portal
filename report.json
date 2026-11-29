@@ -1,44 +1,63 @@
 {
-  "newCount": 3,
-  "changedCount": 1,
+  "newCount": 8,
+  "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-46KA-XYZ",
-      "appName": "Fogrio Delivery",
-      "startDate": "2026-11-26",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-47KA-XYZ",
-      "appName": "Glimbit",
+      "id": "BX026Q-49KA-XYZ",
+      "appName": "Tuteq",
       "startDate": "2026-11-27",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-48KA-XYZ",
-      "appName": "Skandhavel Connect",
+      "id": "BX026Q-50KA-XYZ",
+      "appName": "CCN Christ Calvary",
       "startDate": "2026-11-27",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-51KA-XYZ",
+      "appName": "Water Sort Master",
+      "startDate": "2026-11-28",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-47KB-XYZ",
+      "appName": "Overcomers Summit",
+      "startDate": "2026-11-27",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-48KB-XYZ",
+      "appName": "Privacy Display Guard Pro",
+      "startDate": "2026-11-27",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-49KB-XYZ",
+      "appName": "AquaRush Flood Surf Runner",
+      "startDate": "2026-11-27",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-50KB-XYZ",
+      "appName": "Lab Truck Quiz Auto",
+      "startDate": "2026-11-28",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-33KC-XYZ",
+      "appName": "AMORVIA",
+      "startDate": "2026-11-28",
       "totalDays": 14,
       "status": "active"
     }
   ],
-  "changedApps": [
-    {
-      "id": "BX026Q-43KB-XYZ",
-      "oldRecord": {
-        "appName": "GaoninGo",
-        "startDate": "2026-11-25",
-        "totalDays": 14,
-        "status": "active"
-      },
-      "newRecord": {
-        "appName": "Civil Engineering Master",
-        "startDate": "2026-11-27",
-        "totalDays": 14,
-        "status": "active"
-      }
-    }
-  ]
+  "changedApps": []
 }

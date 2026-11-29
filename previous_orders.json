@@ -1498,5 +1498,53 @@
     "startDate": "2026-11-27",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-49KA-XYZ": {
+    "appName": "Tuteq",
+    "startDate": "2026-11-27",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-50KA-XYZ": {
+    "appName": "CCN Christ Calvary",
+    "startDate": "2026-11-27",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-51KA-XYZ": {
+    "appName": "Water Sort Master",
+    "startDate": "2026-11-28",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-47KB-XYZ": {
+    "appName": "Overcomers Summit",
+    "startDate": "2026-11-27",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-48KB-XYZ": {
+    "appName": "Privacy Display Guard Pro",
+    "startDate": "2026-11-27",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-49KB-XYZ": {
+    "appName": "AquaRush Flood Surf Runner",
+    "startDate": "2026-11-27",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-50KB-XYZ": {
+    "appName": "Lab Truck Quiz Auto",
+    "startDate": "2026-11-28",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-33KC-XYZ": {
+    "appName": "AMORVIA",
+    "startDate": "2026-11-28",
+    "totalDays": 14,
+    "status": "active"
   }
 }
