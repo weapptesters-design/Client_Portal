@@ -1356,14 +1356,14 @@
     "status": "active"
   },
   "BX026Q-37KA-XYZ": {
-    "appName": "KoPee",
-    "startDate": "2026-11-24",
+    "appName": "",
+    "startDate": "2026-11-29",
     "totalDays": 14,
     "status": "active"
   },
   "BX026Q-38KA-XYZ": {
-    "appName": "Fogrio Vendor",
-    "startDate": "2026-11-24",
+    "appName": "",
+    "startDate": "2026-11-29",
     "totalDays": 14,
     "status": "active"
   },
@@ -1470,8 +1470,8 @@
     "status": "active"
   },
   "BX026Q-44KA-XYZ": {
-    "appName": "INAT HABIT",
-    "startDate": "2026-11-26",
+    "appName": "Water Sort Master",
+    "startDate": "2026-11-28",
     "totalDays": 14,
     "status": "active"
   },
@@ -1511,12 +1511,6 @@
     "totalDays": 14,
     "status": "active"
   },
-  "BX026Q-51KA-XYZ": {
-    "appName": "Water Sort Master",
-    "startDate": "2026-11-28",
-    "totalDays": 14,
-    "status": "active"
-  },
   "BX026Q-47KB-XYZ": {
     "appName": "Overcomers Summit",
     "startDate": "2026-11-27",
@@ -1543,6 +1537,24 @@
   },
   "BX026Q-33KC-XYZ": {
     "appName": "AMORVIA",
+    "startDate": "2026-11-28",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-34KC-XYZ": {
+    "appName": "Pizzeria Simrahi",
+    "startDate": "2026-11-28",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-35KC-XYZ": {
+    "appName": "Movexa Studio",
+    "startDate": "2026-11-28",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-36KC-XYZ": {
+    "appName": "Quiz Wala",
     "startDate": "2026-11-28",
     "totalDays": 14,
     "status": "active"

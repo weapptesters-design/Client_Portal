@@ -1,63 +1,74 @@
 {
-  "newCount": 8,
-  "changedCount": 0,
+  "newCount": 3,
+  "changedCount": 3,
   "newApps": [
     {
-      "id": "BX026Q-49KA-XYZ",
-      "appName": "Tuteq",
-      "startDate": "2026-11-27",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-50KA-XYZ",
-      "appName": "CCN Christ Calvary",
-      "startDate": "2026-11-27",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-51KA-XYZ",
-      "appName": "Water Sort Master",
+      "id": "BX026Q-34KC-XYZ",
+      "appName": "Pizzeria Simrahi",
       "startDate": "2026-11-28",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-47KB-XYZ",
-      "appName": "Overcomers Summit",
-      "startDate": "2026-11-27",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-48KB-XYZ",
-      "appName": "Privacy Display Guard Pro",
-      "startDate": "2026-11-27",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-49KB-XYZ",
-      "appName": "AquaRush Flood Surf Runner",
-      "startDate": "2026-11-27",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-50KB-XYZ",
-      "appName": "Lab Truck Quiz Auto",
+      "id": "BX026Q-35KC-XYZ",
+      "appName": "Movexa Studio",
       "startDate": "2026-11-28",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-33KC-XYZ",
-      "appName": "AMORVIA",
+      "id": "BX026Q-36KC-XYZ",
+      "appName": "Quiz Wala",
       "startDate": "2026-11-28",
       "totalDays": 14,
       "status": "active"
     }
   ],
-  "changedApps": []
+  "changedApps": [
+    {
+      "id": "BX026Q-44KA-XYZ",
+      "oldRecord": {
+        "appName": "INAT HABIT",
+        "startDate": "2026-11-26",
+        "totalDays": 14,
+        "status": "active"
+      },
+      "newRecord": {
+        "appName": "Water Sort Master",
+        "startDate": "2026-11-28",
+        "totalDays": 14,
+        "status": "active"
+      }
+    },
+    {
+      "id": "BX026Q-37KA-XYZ",
+      "oldRecord": {
+        "appName": "KoPee",
+        "startDate": "2026-11-24",
+        "totalDays": 14,
+        "status": "active"
+      },
+      "newRecord": {
+        "appName": "",
+        "startDate": "2026-11-29",
+        "totalDays": 14,
+        "status": "active"
+      }
+    },
+    {
+      "id": "BX026Q-38KA-XYZ",
+      "oldRecord": {
+        "appName": "Fogrio Vendor",
+        "startDate": "2026-11-24",
+        "totalDays": 14,
+        "status": "active"
+      },
+      "newRecord": {
+        "appName": "",
+        "startDate": "2026-11-29",
+        "totalDays": 14,
+        "status": "active"
+      }
+    }
+  ]
 }
