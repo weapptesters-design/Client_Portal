@@ -246,7 +246,6 @@ test code,App Name,Start Date,Month ,Year,Prefix,App Code,Suffix ,Total Days,Sta
 45KB,Onebark,25,11,2026,BX026Q,45KB,XYZ,14,active 
 46KB,HPS Academy ,26,11,2026,BX026Q,46KB,XYZ,14,active
 43KA,Virell,25,11,2026,BX026Q,43KA,XYZ,14,active
-44KA,INAT HABIT,26,11,2026,BX026Q,44KA,XYZ,14,active
 45KA,Mahlzeit Go,26,11,2026,BX026Q,45KA,XYZ,14,active 
 46KA,Fogrio Delivery,26,11,2026,BX026Q,46KA,XYZ,14,active
 47KA,Glimbit,27,11,2026,BX026Q,47KA,XYZ,14,active
@@ -262,12 +261,12 @@ test code,App Name,Start Date,Month ,Year,Prefix,App Code,Suffix ,Total Days,Sta
 34KC,Pizzeria Simrahi ,28,11,2026,BX026Q,34KC,XYZ,14,active
 35KC,Movexa Studio ,28,11,2026,BX026Q,35KC,XYZ,14,active
 36KC,Quiz Wala ,28,11,2026,BX026Q,36KC,XYZ,14,active 
-37KA,,29,11,2026,BX026Q,37KA,XYZ,14,active
-38KA,,29,11,2026,BX026Q,38KA,XYZ,14,active
-,,,,2026,BX026Q,,XYZ,14,active 
-,,,,2026,BX026Q,,XYZ,14,active
-,,,,2026,BX026Q,,XYZ,14,active
-,,,,2026,BX026Q,,XYZ,14,active 
+37KC,Bookria ,29,11,2026,BX026Q,37KC,XYZ,14,active
+38KC,UAV Wingman,29,11,2026,BX026Q,38KC,XYZ,14,active
+39KC,Bero ,29,11,2026,BX026Q,39KC,XYZ,14,active 
+40KC,SilentIQ ,29,11,2026,BX026Q,40KC,XYZ,14,active
+01LA ,Night Riders Assistant ,30,12,2026,BX026Q,01LA ,XYZ,14,active
+01LB,Hayran Yapay Zeka Sosyal Ag,30,12,2026,BX026Q,01LB,XYZ,14,active 
 ,,,,2026,BX026Q,,XYZ,14,active
 ,,,,2026,BX026Q,,XYZ,14,active
 ,,,,2026,BX026Q,,XYZ,14,active 
