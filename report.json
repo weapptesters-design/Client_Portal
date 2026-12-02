@@ -1,77 +1,62 @@
 {
   "newCount": 6,
-  "changedCount": 2,
+  "changedCount": 1,
   "newApps": [
     {
-      "id": "BX026Q-37KC-XYZ",
-      "appName": "Bookria",
-      "startDate": "2026-11-29",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-38KC-XYZ",
-      "appName": "UAV Wingman",
-      "startDate": "2026-11-29",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-39KC-XYZ",
-      "appName": "Bero",
-      "startDate": "2026-11-29",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-40KC-XYZ",
-      "appName": "SilentIQ",
-      "startDate": "2026-11-29",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-01LA-XYZ",
-      "appName": "Night Riders Assistant",
+      "id": "BX026Q-02LA-XYZ",
+      "appName": "Online Product Finders B2B",
       "startDate": "2026-12-30",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-01LB-XYZ",
-      "appName": "Hayran Yapay Zeka Sosyal Ag",
+      "id": "BX026Q-03LA-XYZ",
+      "appName": "Math Challenge",
       "startDate": "2026-12-30",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-04LA-XYZ",
+      "appName": "SVPS LEAD PROGRAM",
+      "startDate": "2026-12-01",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-01LC-XYZ",
+      "appName": "Smart Card SA",
+      "startDate": "2026-12-30",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-02LC-XYZ",
+      "appName": "Dilmia",
+      "startDate": "2026-12-30",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-03LC-XYZ",
+      "appName": "SXPlaywr Pro",
+      "startDate": "2026-12-01",
       "totalDays": 14,
       "status": "active"
     }
   ],
   "changedApps": [
     {
-      "id": "BX026Q-37KA-XYZ",
+      "id": "BX026Q-39KC-XYZ",
       "oldRecord": {
-        "appName": "",
+        "appName": "Bero",
         "startDate": "2026-11-29",
         "totalDays": 14,
         "status": "active"
       },
       "newRecord": {
-        "appName": "KoPee",
-        "startDate": "2026-11-24",
-        "totalDays": 14,
-        "status": "active"
-      }
-    },
-    {
-      "id": "BX026Q-38KA-XYZ",
-      "oldRecord": {
-        "appName": "",
-        "startDate": "2026-11-29",
-        "totalDays": 14,
-        "status": "active"
-      },
-      "newRecord": {
-        "appName": "Fogrio Vendor",
-        "startDate": "2026-11-24",
+        "appName": "Convees",
+        "startDate": "2026-11-01",
         "totalDays": 14,
         "status": "active"
       }
