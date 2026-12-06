@@ -280,7 +280,7 @@ test code,App Name,Start Date,Month ,Year,Prefix,App Code,Suffix ,Total Days,Sta
 03LB,Catdoku,2,12,2026,BX026Q,03LB,XYZ,14,active 
 04LB,Zone Wars,3,12,2026,BX026Q,04LB,XYZ,14,active
 05LB,MyDay  Daily Tasks ,4,12,2026,BX026Q,05LB,XYZ,14,active
-,,,12,2026,BX026Q,,XYZ,14,active
+02LC ,Vanya Holiday ,4,12,2026,BX026Q,02LC ,XYZ,14,active
 ,,,12,2026,BX026Q,,XYZ,14,active 
 ,,,12,2026,BX026Q,,XYZ,14,active
 ,,,12,2026,BX026Q,,XYZ,14,active
