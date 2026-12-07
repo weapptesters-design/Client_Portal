@@ -1,11 +1,25 @@
 {
-  "newCount": 1,
+  "newCount": 3,
   "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-02LC-XYZ",
-      "appName": "Vanya Holiday",
-      "startDate": "2026-12-04",
+      "id": "BX026Q-06LB-XYZ",
+      "appName": "NBSS HR SERVICES",
+      "startDate": "2026-12-05",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-08LA-XYZ",
+      "appName": "Woodify",
+      "startDate": "2026-12-06",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-05LC-XYZ",
+      "appName": "Beast Hunt 3D",
+      "startDate": "2026-12-05",
       "totalDays": 14,
       "status": "active"
     }
