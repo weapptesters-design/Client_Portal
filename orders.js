@@ -1696,5 +1696,53 @@ window.ORDERS = {
     "startDate": "2026-12-05",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-09LA-XYZ": {
+    "appName": "Dloklz Vendor",
+    "startDate": "2026-12-06",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-10LA-XYZ": {
+    "appName": "Trimora",
+    "startDate": "2026-12-06",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-07LB-XYZ": {
+    "appName": "Sudoku Way of the Ronin",
+    "startDate": "2026-12-06",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-08LB-XYZ": {
+    "appName": "Radio Darks",
+    "startDate": "2026-12-06",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-10LB-XYZ": {
+    "appName": "Punjabi Trading School",
+    "startDate": "2026-12-06",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-11LB-XYZ": {
+    "appName": "Pandakoku Panda Logic",
+    "startDate": "2026-12-06",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-06LC-XYZ": {
+    "appName": "Chess Dynasty",
+    "startDate": "2026-12-06",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-07LC-XYZ": {
+    "appName": "HoshCare",
+    "startDate": "2026-12-06",
+    "totalDays": 14,
+    "status": "active"
   }
 }
