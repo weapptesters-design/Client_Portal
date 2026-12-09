@@ -1744,5 +1744,35 @@ window.ORDERS = {
     "startDate": "2026-12-06",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-12LB-XYZ": {
+    "appName": "Brento Agent",
+    "startDate": "2026-12-07",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-11LA-XYZ": {
+    "appName": "Gbp Local Ranker",
+    "startDate": "2026-12-07",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-12LA-XYZ": {
+    "appName": "Firewall For Seaman",
+    "startDate": "2026-12-07",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-08LC-XYZ": {
+    "appName": "Nisbat",
+    "startDate": "2026-12-07",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-09LC-XYZ": {
+    "appName": "Aapla Chopda",
+    "startDate": "2026-12-07",
+    "totalDays": 14,
+    "status": "active"
   }
 }
