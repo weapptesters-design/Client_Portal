@@ -1774,5 +1774,59 @@ window.ORDERS = {
     "startDate": "2026-12-07",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-10LC-XYZ": {
+    "appName": "Omlle",
+    "startDate": "2026-12-08",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-11LC-XYZ": {
+    "appName": "Fobhelm",
+    "startDate": "2026-12-08",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-13LB-XYZ": {
+    "appName": "Kivsmate Math Physics Logic",
+    "startDate": "2026-12-08",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-14LB-XYZ": {
+    "appName": "Caca  Palavras Brasil",
+    "startDate": "2026-12-08",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-15LB-XYZ": {
+    "appName": "MisterSign",
+    "startDate": "2026-12-09",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-16LB-XYZ": {
+    "appName": "World Flip Gravity Puzzle",
+    "startDate": "2026-12-09",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-13LA-XYZ": {
+    "appName": "Smart Watch Connect  BT Sync",
+    "startDate": "2026-12-09",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-14LA-XYZ": {
+    "appName": "MahaPariksha",
+    "startDate": "2026-12-09",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-12LC-XYZ": {
+    "appName": "Paw20 Hand Game",
+    "startDate": "2026-12-09",
+    "totalDays": 14,
+    "status": "active"
   }
 }
