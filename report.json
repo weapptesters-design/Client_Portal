@@ -1,67 +1,25 @@
 {
-  "newCount": 9,
+  "newCount": 3,
   "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-10LC-XYZ",
-      "appName": "Omlle",
-      "startDate": "2026-12-08",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-11LC-XYZ",
-      "appName": "Fobhelm",
-      "startDate": "2026-12-08",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-13LB-XYZ",
-      "appName": "Kivsmate Math Physics Logic",
-      "startDate": "2026-12-08",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-14LB-XYZ",
-      "appName": "Caca  Palavras Brasil",
-      "startDate": "2026-12-08",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-15LB-XYZ",
-      "appName": "MisterSign",
+      "id": "BX026Q-15LA-XYZ",
+      "appName": "Haan Ji Hazaribagh Services",
       "startDate": "2026-12-09",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-16LB-XYZ",
-      "appName": "World Flip Gravity Puzzle",
-      "startDate": "2026-12-09",
+      "id": "BX026Q-16LA-XYZ",
+      "appName": "Arrow Shooter",
+      "startDate": "2026-12-10",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-13LA-XYZ",
-      "appName": "Smart Watch Connect  BT Sync",
-      "startDate": "2026-12-09",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-14LA-XYZ",
-      "appName": "MahaPariksha",
-      "startDate": "2026-12-09",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-12LC-XYZ",
-      "appName": "Paw20 Hand Game",
-      "startDate": "2026-12-09",
+      "id": "BX026Q-17LA-XYZ",
+      "appName": "Mobicalendar",
+      "startDate": "2026-12-10",
       "totalDays": 14,
       "status": "active"
     }

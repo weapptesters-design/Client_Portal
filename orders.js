@@ -1828,5 +1828,23 @@ window.ORDERS = {
     "startDate": "2026-12-09",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-15LA-XYZ": {
+    "appName": "Haan Ji Hazaribagh Services",
+    "startDate": "2026-12-09",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-16LA-XYZ": {
+    "appName": "Arrow Shooter",
+    "startDate": "2026-12-10",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-17LA-XYZ": {
+    "appName": "Mobicalendar",
+    "startDate": "2026-12-10",
+    "totalDays": 14,
+    "status": "active"
   }
 }
