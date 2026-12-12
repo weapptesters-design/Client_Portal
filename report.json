@@ -1,28 +1,65 @@
 {
-  "newCount": 3,
-  "changedCount": 0,
+  "newCount": 6,
+  "changedCount": 1,
   "newApps": [
     {
-      "id": "BX026Q-15LA-XYZ",
-      "appName": "Haan Ji Hazaribagh Services",
-      "startDate": "2026-12-09",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-16LA-XYZ",
-      "appName": "Arrow Shooter",
+      "id": "BX026Q-13LC-XYZ",
+      "appName": "Paint The Flag",
       "startDate": "2026-12-10",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-17LA-XYZ",
-      "appName": "Mobicalendar",
+      "id": "BX026Q-14LC-XYZ",
+      "appName": "Video Compressor",
       "startDate": "2026-12-10",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-18LA-XYZ",
+      "appName": "Dream Ads",
+      "startDate": "2026-12-11",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-17LB-XYZ",
+      "appName": "Edufy Academy",
+      "startDate": "2026-12-11",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-19LA-XYZ",
+      "appName": "BusBusGo",
+      "startDate": "2026-12-11",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-15LC-XYZ",
+      "appName": "Melo",
+      "startDate": "2026-12-11",
       "totalDays": 14,
       "status": "active"
     }
   ],
-  "changedApps": []
+  "changedApps": [
+    {
+      "id": "BX026Q-16LA-XYZ",
+      "oldRecord": {
+        "appName": "Arrow Shooter",
+        "startDate": "2026-12-10",
+        "totalDays": 14,
+        "status": "active"
+      },
+      "newRecord": {
+        "appName": "Exploring Eats",
+        "startDate": "2026-12-11",
+        "totalDays": 14,
+        "status": "active"
+      }
+    }
+  ]
 }

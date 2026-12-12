@@ -1836,14 +1836,50 @@
     "status": "active"
   },
   "BX026Q-16LA-XYZ": {
-    "appName": "Arrow Shooter",
-    "startDate": "2026-12-10",
+    "appName": "Exploring Eats",
+    "startDate": "2026-12-11",
     "totalDays": 14,
     "status": "active"
   },
   "BX026Q-17LA-XYZ": {
     "appName": "Mobicalendar",
     "startDate": "2026-12-10",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-13LC-XYZ": {
+    "appName": "Paint The Flag",
+    "startDate": "2026-12-10",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-14LC-XYZ": {
+    "appName": "Video Compressor",
+    "startDate": "2026-12-10",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-18LA-XYZ": {
+    "appName": "Dream Ads",
+    "startDate": "2026-12-11",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-17LB-XYZ": {
+    "appName": "Edufy Academy",
+    "startDate": "2026-12-11",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-19LA-XYZ": {
+    "appName": "BusBusGo",
+    "startDate": "2026-12-11",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-15LC-XYZ": {
+    "appName": "Melo",
+    "startDate": "2026-12-11",
     "totalDays": 14,
     "status": "active"
   }
