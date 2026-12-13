@@ -1,62 +1,41 @@
 {
-  "newCount": 6,
+  "newCount": 3,
   "changedCount": 1,
   "newApps": [
     {
-      "id": "BX026Q-13LC-XYZ",
-      "appName": "Paint The Flag",
-      "startDate": "2026-12-10",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-14LC-XYZ",
-      "appName": "Video Compressor",
-      "startDate": "2026-12-10",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-18LA-XYZ",
-      "appName": "Dream Ads",
+      "id": "BX026Q-09LB-XYZ",
+      "appName": "LivraisonsPlus",
       "startDate": "2026-12-11",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-17LB-XYZ",
-      "appName": "Edufy Academy",
-      "startDate": "2026-12-11",
+      "id": "BX026Q-20LA-XYZ",
+      "appName": "DocValley",
+      "startDate": "2026-12-12",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-19LA-XYZ",
-      "appName": "BusBusGo",
-      "startDate": "2026-12-11",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-15LC-XYZ",
-      "appName": "Melo",
-      "startDate": "2026-12-11",
+      "id": "BX026Q-21LA-XYZ",
+      "appName": "Floky",
+      "startDate": "2026-12-12",
       "totalDays": 14,
       "status": "active"
     }
   ],
   "changedApps": [
     {
-      "id": "BX026Q-16LA-XYZ",
+      "id": "BX026Q-18LA-XYZ",
       "oldRecord": {
-        "appName": "Arrow Shooter",
-        "startDate": "2026-12-10",
+        "appName": "Dream Ads",
+        "startDate": "2026-12-11",
         "totalDays": 14,
         "status": "active"
       },
       "newRecord": {
-        "appName": "Exploring Eats",
-        "startDate": "2026-12-11",
+        "appName": "TryOn AI Feed",
+        "startDate": "2026-12-12",
         "totalDays": 14,
         "status": "active"
       }

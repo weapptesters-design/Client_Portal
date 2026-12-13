@@ -1860,8 +1860,8 @@
     "status": "active"
   },
   "BX026Q-18LA-XYZ": {
-    "appName": "Dream Ads",
-    "startDate": "2026-12-11",
+    "appName": "TryOn AI Feed",
+    "startDate": "2026-12-12",
     "totalDays": 14,
     "status": "active"
   },
@@ -1880,6 +1880,24 @@
   "BX026Q-15LC-XYZ": {
     "appName": "Melo",
     "startDate": "2026-12-11",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-09LB-XYZ": {
+    "appName": "LivraisonsPlus",
+    "startDate": "2026-12-11",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-20LA-XYZ": {
+    "appName": "DocValley",
+    "startDate": "2026-12-12",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-21LA-XYZ": {
+    "appName": "Floky",
+    "startDate": "2026-12-12",
     "totalDays": 14,
     "status": "active"
   }
