@@ -1,44 +1,21 @@
 {
-  "newCount": 3,
-  "changedCount": 1,
+  "newCount": 2,
+  "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-09LB-XYZ",
-      "appName": "LivraisonsPlus",
-      "startDate": "2026-12-11",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-20LA-XYZ",
-      "appName": "DocValley",
+      "id": "BX026Q-16LC-XYZ",
+      "appName": "Kaimur App",
       "startDate": "2026-12-12",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-21LA-XYZ",
-      "appName": "Floky",
-      "startDate": "2026-12-12",
+      "id": "BX026Q-17LC-XYZ",
+      "appName": "MindFul Garden",
+      "startDate": "2026-12-13",
       "totalDays": 14,
       "status": "active"
     }
   ],
-  "changedApps": [
-    {
-      "id": "BX026Q-18LA-XYZ",
-      "oldRecord": {
-        "appName": "Dream Ads",
-        "startDate": "2026-12-11",
-        "totalDays": 14,
-        "status": "active"
-      },
-      "newRecord": {
-        "appName": "TryOn AI Feed",
-        "startDate": "2026-12-12",
-        "totalDays": 14,
-        "status": "active"
-      }
-    }
-  ]
+  "changedApps": []
 }
