@@ -1954,5 +1954,17 @@ window.ORDERS = {
     "startDate": "2026-12-14",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-26LA-XYZ": {
+    "appName": "Signal Food Order Online",
+    "startDate": "2026-12-15",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-27LA-XYZ": {
+    "appName": "LocalWit",
+    "startDate": "2026-12-15",
+    "totalDays": 14,
+    "status": "active"
   }
 }
