@@ -1966,5 +1966,17 @@ window.ORDERS = {
     "startDate": "2026-12-15",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-21LB-XYZ": {
+    "appName": "QuantX",
+    "startDate": "2026-12-15",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-28LA-XYZ": {
+    "appName": "TalkBe",
+    "startDate": "2026-12-16",
+    "totalDays": 14,
+    "status": "active"
   }
 }

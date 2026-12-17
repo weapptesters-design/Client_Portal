@@ -3,16 +3,16 @@
   "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-26LA-XYZ",
-      "appName": "Signal Food Order Online",
+      "id": "BX026Q-21LB-XYZ",
+      "appName": "QuantX",
       "startDate": "2026-12-15",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-27LA-XYZ",
-      "appName": "LocalWit",
-      "startDate": "2026-12-15",
+      "id": "BX026Q-28LA-XYZ",
+      "appName": "TalkBe",
+      "startDate": "2026-12-16",
       "totalDays": 14,
       "status": "active"
     }

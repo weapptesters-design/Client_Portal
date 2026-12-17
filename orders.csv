@@ -329,8 +329,8 @@ test code,App Name,Start Date,Month ,Year,Prefix,App Code,Suffix ,Total Days,Sta
 20LB,Exploring Eats Partner,14,12,2026,BX026Q,20LB,XYZ,14,active
 26LA,Signal Food Order Online,15,12,2026,BX026Q,26LA,XYZ,14,active
 27LA,LocalWit,15,12,2026,BX026Q,27LA,XYZ,14,active
-,,,12,2026,BX026Q,,XYZ,14,active
-,,,12,2026,BX026Q,,XYZ,14,active 
+21LB,QuantX,15,12,2026,BX026Q,21LB,XYZ,14,active
+28LA,TalkBe,16,12,2026,BX026Q,28LA,XYZ,14,active 
 ,,,12,,BX026Q,,XYZ,14,active
 ,,,12,,BX026Q,,XYZ,14,active
 ,,,12,,BX026Q,,XYZ,14,active
