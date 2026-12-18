@@ -1978,5 +1978,53 @@
     "startDate": "2026-12-16",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-29LA-XYZ": {
+    "appName": "ilan studyo",
+    "startDate": "2026-12-16",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-22LB-XYZ": {
+    "appName": "WannaFit",
+    "startDate": "2026-12-16",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-18LC-XYZ": {
+    "appName": "Santu Sir",
+    "startDate": "2026-12-14",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-19LC-XYZ": {
+    "appName": "Exploring Eats Delivery",
+    "startDate": "2026-12-14",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-20LC-XYZ": {
+    "appName": "DropDisk",
+    "startDate": "2026-12-16",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-21LC-XYZ": {
+    "appName": "Lotlux",
+    "startDate": "2026-12-16",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-22LC-XYZ": {
+    "appName": "WannaFit",
+    "startDate": "2026-12-16",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-30LA-XYZ": {
+    "appName": "Mahlzeit Go Partner",
+    "startDate": "2026-12-17",
+    "totalDays": 14,
+    "status": "active"
   }
 }

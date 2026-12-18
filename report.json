@@ -1,18 +1,60 @@
 {
-  "newCount": 2,
+  "newCount": 8,
   "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-21LB-XYZ",
-      "appName": "QuantX",
-      "startDate": "2026-12-15",
+      "id": "BX026Q-29LA-XYZ",
+      "appName": "ilan studyo",
+      "startDate": "2026-12-16",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-28LA-XYZ",
-      "appName": "TalkBe",
+      "id": "BX026Q-22LB-XYZ",
+      "appName": "WannaFit",
       "startDate": "2026-12-16",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-18LC-XYZ",
+      "appName": "Santu Sir",
+      "startDate": "2026-12-14",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-19LC-XYZ",
+      "appName": "Exploring Eats Delivery",
+      "startDate": "2026-12-14",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-20LC-XYZ",
+      "appName": "DropDisk",
+      "startDate": "2026-12-16",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-21LC-XYZ",
+      "appName": "Lotlux",
+      "startDate": "2026-12-16",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-22LC-XYZ",
+      "appName": "WannaFit",
+      "startDate": "2026-12-16",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-30LA-XYZ",
+      "appName": "Mahlzeit Go Partner",
+      "startDate": "2026-12-17",
       "totalDays": 14,
       "status": "active"
     }
