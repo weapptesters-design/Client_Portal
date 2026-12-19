@@ -2026,5 +2026,53 @@ window.ORDERS = {
     "startDate": "2026-12-17",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-31LA-XYZ": {
+    "appName": "Pockit",
+    "startDate": "2026-12-17",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-32LA-XYZ": {
+    "appName": "EXITO",
+    "startDate": "2026-12-17",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-33LA-XYZ": {
+    "appName": "Spillit",
+    "startDate": "2026-12-17",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-34LA-XYZ": {
+    "appName": "Show do Direito Simulado OAB",
+    "startDate": "2026-12-18",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-23LC-XYZ": {
+    "appName": "Signarro",
+    "startDate": "2026-12-17",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-24LC-XYZ": {
+    "appName": "AlienOrbit TD",
+    "startDate": "2026-12-17",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-23LB-XYZ": {
+    "appName": "EXITO Delivery Boy",
+    "startDate": "2026-12-17",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-24LB-XYZ": {
+    "appName": "EXITO Vendor",
+    "startDate": "2026-12-17",
+    "totalDays": 14,
+    "status": "active"
   }
 }
