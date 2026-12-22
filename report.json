@@ -1,11 +1,32 @@
 {
-  "newCount": 1,
+  "newCount": 4,
   "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-36LA-XYZ",
-      "appName": "GyaanKids",
-      "startDate": "2026-12-19",
+      "id": "BX026Q-37LA-XYZ",
+      "appName": "InnerBloom",
+      "startDate": "2026-12-20",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "25LB-XYZ-14",
+      "appName": "20",
+      "startDate": "BX026Q-2026-12",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-26LB-XYZ",
+      "appName": "Paynexa",
+      "startDate": "2026-12-20",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-28LB-XYZ",
+      "appName": "Billvik  GST Billing POS",
+      "startDate": "2026-12-20",
       "totalDays": 14,
       "status": "active"
     }
