@@ -2093,9 +2093,9 @@ window.ORDERS = {
     "totalDays": 14,
     "status": "active"
   },
-  "25LB-XYZ-14": {
-    "appName": "20",
-    "startDate": "BX026Q-2026-12",
+  "BX026Q-25LB-XYZ": {
+    "appName": "Project Lyssa The Carnage",
+    "startDate": "2026-12-20",
     "totalDays": 14,
     "status": "active"
   },

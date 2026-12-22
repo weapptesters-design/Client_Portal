@@ -350,8 +350,7 @@ test code,App Name,Start Date,Month ,Year,Prefix,App Code,Suffix ,Total Days,Sta
 35LA,Banana Rings,19,12,2026,BX026Q,35LA,XYZ,14,active
 36LA ,GyaanKids,19,12,2026,BX026Q,36LA ,XYZ,14,active
 37LA,InnerBloom,20,12,2026,BX026Q,37LA,XYZ,14,active
-25LB,"Project Lyssa The Carnage
-https",20,12,2026,BX026Q,25LB,XYZ,14,active
+25LB,Project Lyssa The Carnage,20,12,2026,BX026Q,25LB,XYZ,14,active
 26LB,Paynexa ,20,12,2026,BX026Q,26LB,XYZ,14,active
 28LB,Billvik  GST Billing POS,20,12,2026,BX026Q,28LB,XYZ,14,active
 ,,,12,2026,BX026Q,,XYZ,14,active
