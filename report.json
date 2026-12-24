@@ -3,30 +3,30 @@
   "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-38LA-XYZ",
-      "appName": "EnteApp",
-      "startDate": "2026-12-21",
+      "id": "BX026Q-32LB-XYZ",
+      "appName": "Play Diamond",
+      "startDate": "2026-12-23",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-29LB-XYZ",
-      "appName": "From a Single Drop Evolution",
-      "startDate": "2026-12-21",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-30LB-XYZ",
-      "appName": "UrbunRoots",
-      "startDate": "2026-12-21",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-31LB-XYZ",
-      "appName": "Fun2Face",
+      "id": "BX026Q-25LC-XYZ",
+      "appName": "Hardoo",
       "startDate": "2026-12-22",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-26LC-XYZ",
+      "appName": "Hello Pizza Pilani",
+      "startDate": "2026-12-22",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-39LA-XYZ",
+      "appName": "PP Website",
+      "startDate": "2026-12-23",
       "totalDays": 14,
       "status": "active"
     }
