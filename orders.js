@@ -2158,5 +2158,17 @@ window.ORDERS = {
     "startDate": "2026-12-23",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-27LC-XYZ": {
+    "appName": "SMS Vault",
+    "startDate": "2026-12-23",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-33LB-XYZ": {
+    "appName": "Elifba Ezdi Ezdi Alphabate",
+    "startDate": "2026-12-24",
+    "totalDays": 14,
+    "status": "active"
   }
 }
