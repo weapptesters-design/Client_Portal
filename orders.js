@@ -2170,5 +2170,35 @@ window.ORDERS = {
     "startDate": "2026-12-24",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-34LB-XYZ": {
+    "appName": "Agriculture Exam Prep And GK",
+    "startDate": "2026-12-24",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-35LB-XYZ": {
+    "appName": "PaxelPro IT  Software",
+    "startDate": "2026-12-24",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-36LB-XYZ": {
+    "appName": "Aadishwar Dham",
+    "startDate": "2026-12-24",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-28LC-XYZ": {
+    "appName": "CheckMyPart",
+    "startDate": "2026-12-24",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-40LA-XYZ": {
+    "appName": "AI NOTES",
+    "startDate": "2026-12-25",
+    "totalDays": 14,
+    "status": "active"
   }
 }

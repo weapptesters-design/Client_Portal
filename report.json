@@ -1,18 +1,39 @@
 {
-  "newCount": 2,
+  "newCount": 5,
   "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-27LC-XYZ",
-      "appName": "SMS Vault",
-      "startDate": "2026-12-23",
+      "id": "BX026Q-34LB-XYZ",
+      "appName": "Agriculture Exam Prep And GK",
+      "startDate": "2026-12-24",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-33LB-XYZ",
-      "appName": "Elifba Ezdi Ezdi Alphabate",
+      "id": "BX026Q-35LB-XYZ",
+      "appName": "PaxelPro IT  Software",
       "startDate": "2026-12-24",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-36LB-XYZ",
+      "appName": "Aadishwar Dham",
+      "startDate": "2026-12-24",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-28LC-XYZ",
+      "appName": "CheckMyPart",
+      "startDate": "2026-12-24",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-40LA-XYZ",
+      "appName": "AI NOTES",
+      "startDate": "2026-12-25",
       "totalDays": 14,
       "status": "active"
     }
