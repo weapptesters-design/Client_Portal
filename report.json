@@ -1,38 +1,45 @@
 {
-  "newCount": 5,
+  "newCount": 6,
   "changedCount": 0,
   "newApps": [
     {
-      "id": "BX026Q-34LB-XYZ",
-      "appName": "Agriculture Exam Prep And GK",
-      "startDate": "2026-12-24",
+      "id": "BX026Q-41LA-XYZ",
+      "appName": "Farm360 Delivery Man",
+      "startDate": "2026-12-25",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-35LB-XYZ",
-      "appName": "PaxelPro IT  Software",
-      "startDate": "2026-12-24",
+      "id": "BX026Q-42LA-XYZ",
+      "appName": "Spotly Driver",
+      "startDate": "2026-12-25",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-36LB-XYZ",
-      "appName": "Aadishwar Dham",
-      "startDate": "2026-12-24",
+      "id": "BX026Q-37LB-XYZ",
+      "appName": "Retro Snake97",
+      "startDate": "2026-12-25",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-28LC-XYZ",
-      "appName": "CheckMyPart",
-      "startDate": "2026-12-24",
+      "id": "BX026Q-38LB-XYZ",
+      "appName": "CricMaidan Cricket Scorer",
+      "startDate": "2026-12-25",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-40LA-XYZ",
-      "appName": "AI NOTES",
+      "id": "BX026Q-29LC-XYZ",
+      "appName": "Biteasy",
+      "startDate": "2026-12-25",
+      "totalDays": 14,
+      "status": "active"
+    },
+    {
+      "id": "BX026Q-30LC-XYZ",
+      "appName": "Farm360",
       "startDate": "2026-12-25",
       "totalDays": 14,
       "status": "active"

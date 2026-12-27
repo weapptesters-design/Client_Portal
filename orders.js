@@ -2200,5 +2200,41 @@ window.ORDERS = {
     "startDate": "2026-12-25",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-41LA-XYZ": {
+    "appName": "Farm360 Delivery Man",
+    "startDate": "2026-12-25",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-42LA-XYZ": {
+    "appName": "Spotly Driver",
+    "startDate": "2026-12-25",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-37LB-XYZ": {
+    "appName": "Retro Snake97",
+    "startDate": "2026-12-25",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-38LB-XYZ": {
+    "appName": "CricMaidan Cricket Scorer",
+    "startDate": "2026-12-25",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-29LC-XYZ": {
+    "appName": "Biteasy",
+    "startDate": "2026-12-25",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-30LC-XYZ": {
+    "appName": "Farm360",
+    "startDate": "2026-12-25",
+    "totalDays": 14,
+    "status": "active"
   }
 }
