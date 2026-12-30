@@ -391,9 +391,9 @@ test code,App Name,Start Date,Month ,Year,Prefix,App Code,Suffix ,Total Days,Sta
 48LA,Ludo Jalsa,28,12,2026,BX026Q,48LA,XYZ,14,active
 46LB,CrackPCMB,27,12,2026,BX026Q,46LB,XYZ,14,active
 49LA,Bihar DEIEd Entrance Prep 2027,28,12,2026,BX026Q,49LA,XYZ,14,active
-,,,12,2026,BX026Q,,XYZ,14,active
-,,,12,2026,BX026Q,,XYZ,14,active
-,,,12,2026,BX026Q,,,,
-,,,12,2026,BX026Q,,,,
-,,,12,2026,,,,,
-,,,,2026,,,,,
+47LB,BlackieFit,28,12,2026,BX026Q,47LB,XYZ,14,active
+48LB,Rose Live,28,12,2026,BX026Q,48LB,XYZ,14,active
+49LB,Mega Deals Daily Offers ,28,12,2026,BX026Q,49LB,XYZ,14,active
+50LB,Spotly,28,12,2026,BX026Q,50LB,XYZ,14,active
+,,,12,2026,,,XYZ,14,active
+,,,,2026,,,XYZ,14,active

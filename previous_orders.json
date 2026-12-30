@@ -2338,5 +2338,29 @@
     "startDate": "2026-12-28",
     "totalDays": 14,
     "status": "active"
+  },
+  "BX026Q-47LB-XYZ": {
+    "appName": "BlackieFit",
+    "startDate": "2026-12-28",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-48LB-XYZ": {
+    "appName": "Rose Live",
+    "startDate": "2026-12-28",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-49LB-XYZ": {
+    "appName": "Mega Deals Daily Offers",
+    "startDate": "2026-12-28",
+    "totalDays": 14,
+    "status": "active"
+  },
+  "BX026Q-50LB-XYZ": {
+    "appName": "Spotly",
+    "startDate": "2026-12-28",
+    "totalDays": 14,
+    "status": "active"
   }
 }
