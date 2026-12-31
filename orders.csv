@@ -395,5 +395,10 @@ test code,App Name,Start Date,Month ,Year,Prefix,App Code,Suffix ,Total Days,Sta
 48LB,Rose Live,28,12,2026,BX026Q,48LB,XYZ,14,active
 49LB,Mega Deals Daily Offers ,28,12,2026,BX026Q,49LB,XYZ,14,active
 50LB,Spotly,28,12,2026,BX026Q,50LB,XYZ,14,active
-,,,12,2026,,,XYZ,14,active
-,,,,2026,,,XYZ,14,active
+51LB,Ajna Scan,29,12,2026,BX026Q,51LB,XYZ,14,active
+50LA,Ajna PDF,29,12,2026,BX026Q,50LA,XYZ,14,active
+51LA,Ajna Docs,29,12,2026,BX026Q,51LA,XYZ,14,active
+32LC,Insane Run,28,12,2026,BX026Q,32LC,XYZ,14,active
+33LC,Ajna QR,29,12,2026,BX026Q,33LC,XYZ,14,active
+34LC,Save Gajju,29,12,2026,BX026Q,34LC,XYZ,14,active
+35LC,OStyle Family ,29,12,2026,BX026Q,35LC,XYZ,14,active
