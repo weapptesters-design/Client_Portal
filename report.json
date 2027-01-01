@@ -1,56 +1,51 @@
 {
-  "newCount": 7,
-  "changedCount": 0,
+  "newCount": 4,
+  "changedCount": 1,
   "newApps": [
     {
-      "id": "BX026Q-51LB-XYZ",
-      "appName": "Ajna Scan",
-      "startDate": "2026-12-29",
+      "id": "BX027Q-01AB-XYZ",
+      "appName": "Kanvertix",
+      "startDate": "2026-12-30",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-50LA-XYZ",
-      "appName": "Ajna PDF",
-      "startDate": "2026-12-29",
+      "id": "BX027Q-01AA-XYZ",
+      "appName": "Dot Crush",
+      "startDate": "2026-12-31",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-51LA-XYZ",
-      "appName": "Ajna Docs",
-      "startDate": "2026-12-29",
+      "id": "BX027Q-02AB-XYZ",
+      "appName": "AC Tech Home Service  Repair",
+      "startDate": "2026-12-30",
       "totalDays": 14,
       "status": "active"
     },
     {
-      "id": "BX026Q-32LC-XYZ",
-      "appName": "Insane Run",
-      "startDate": "2026-12-28",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-33LC-XYZ",
-      "appName": "Ajna QR",
-      "startDate": "2026-12-29",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-34LC-XYZ",
-      "appName": "Save Gajju",
-      "startDate": "2026-12-29",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX026Q-35LC-XYZ",
-      "appName": "OStyle Family",
-      "startDate": "2026-12-29",
+      "id": "BX027Q-01AC-XYZ",
+      "appName": "Lumio",
+      "startDate": "2026-12-31",
       "totalDays": 14,
       "status": "active"
     }
   ],
-  "changedApps": []
+  "changedApps": [
+    {
+      "id": "BX026Q-29LC-XYZ",
+      "oldRecord": {
+        "appName": "Biteasy",
+        "startDate": "2026-12-25",
+        "totalDays": 14,
+        "status": "active"
+      },
+      "newRecord": {
+        "appName": "Carrom Crown",
+        "startDate": "2026-12-30",
+        "totalDays": 14,
+        "status": "active"
+      }
+    }
+  ]
 }
