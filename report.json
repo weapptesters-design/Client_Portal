@@ -1,51 +1,14 @@
 {
-  "newCount": 4,
-  "changedCount": 1,
+  "newCount": 1,
+  "changedCount": 0,
   "newApps": [
     {
-      "id": "BX027Q-01AB-XYZ",
-      "appName": "Kanvertix",
-      "startDate": "2026-12-30",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX027Q-01AA-XYZ",
-      "appName": "Dot Crush",
-      "startDate": "2026-12-31",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX027Q-02AB-XYZ",
-      "appName": "AC Tech Home Service  Repair",
-      "startDate": "2026-12-30",
-      "totalDays": 14,
-      "status": "active"
-    },
-    {
-      "id": "BX027Q-01AC-XYZ",
-      "appName": "Lumio",
+      "id": "BX027Q-02AC-XYZ",
+      "appName": "Spoken English In Hindi",
       "startDate": "2026-12-31",
       "totalDays": 14,
       "status": "active"
     }
   ],
-  "changedApps": [
-    {
-      "id": "BX026Q-29LC-XYZ",
-      "oldRecord": {
-        "appName": "Biteasy",
-        "startDate": "2026-12-25",
-        "totalDays": 14,
-        "status": "active"
-      },
-      "newRecord": {
-        "appName": "Carrom Crown",
-        "startDate": "2026-12-30",
-        "totalDays": 14,
-        "status": "active"
-      }
-    }
-  ]
+  "changedApps": []
 }
